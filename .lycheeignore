@@ -1,0 +1,2 @@
+# ACM Digital Library returns 403 to automated clients; these DOIs were checked by hand against Crossref.
+^https://doi\.org/10\.1145/
